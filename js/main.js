@@ -77,7 +77,7 @@ if (form) {
 // Real photos: use images/<name>.jpg when present, otherwise keep the artwork
 document.querySelectorAll('[data-photo]').forEach(el => {
   const src = el.dataset.photo, im = new Image();
-  im.onload = () => { el.style.setProperty('--photo', 'url("' + im.src + '")'); el.classList.add('has-photo'); };
+  im.onload = () => { el.style.setProperty('--ar', (im.naturalWidth / im.naturalHeight).toFixed(4)); el.style.setProperty('--photo', 'url("' + im.src + '")'); el.classList.add('has-photo'); };
   im.src = src;
 });
 
