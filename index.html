@@ -8,8 +8,8 @@
 <link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body>
 <div class="gate" id="gate" hidden>
@@ -25,11 +25,12 @@
     <button class="btn btn-red" id="gate-agree">I Agree &mdash; Proceed to Website</button>
   </div>
 </div>
+<div class="topbar"><div class="container"><span>Mon &ndash; Sat: 10:00 AM &ndash; 6:30 PM</span><span><a href="tel:+910000000000">+91 00000 00000</a><a href="mailto:info@example.com">info@example.com</a></span></div></div>
 <header class="site-header">
   <div class="container nav-wrap">
     <a href="index.html" class="brand" aria-label="Sri Swastik Charities home"><img src="images/logo.png" alt="Sri Swastik Charities – Every step counts"></a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav" id="nav"><a href="about.html">About Us</a><a href="practice-areas.html">Practice Areas</a><a href="team.html">Our Team</a><a href="publications.html">Publication</a><a href="career.html">Career</a><a href="contact.html" class="nav-cta">Contact Us</a></nav>
+    <nav class="nav" id="nav"><a href="about.html">About Us</a><a href="practice-areas.html">Practice Areas</a><a href="team.html">Our Team</a><a href="publications.html">Publication</a><a href="career.html">Career</a><a href="contact.html" class="nav-cta">Book a Consultation</a></nav>
   </div>
 </header>
 <main>
@@ -41,32 +42,37 @@
       <h1>Trusted legal counsel, <span>every step</span> of the way.</h1>
       <p class="lead">Sri Swastik Charities is a full-service law firm advising individuals, families, trusts and businesses with clarity, integrity and a commitment to results.</p>
       <div class="hero-actions"><a href="contact.html" class="btn btn-red">Book a Consultation</a><a href="practice-areas.html" class="btn btn-ghost">Our Practice Areas</a></div>
+      <div class="chips"><span class="chip"><b>★ 4.9/5</b> client rating</span><span class="chip">Free first consultation</span><span class="chip">24/7 support</span></div>
     </div>
-    <aside class="hero-card">
-      <span class="tag">Featured Insight</span>
-      <h3>Seeking probate of a will — what you need to know</h3>
-      <p>A plain-language note on probate and what it means for families and executors.</p>
-      <p class="meta">Published on: 27 Jan 2026</p>
-      <a href="article-1.html" class="link-arrow">Read more →</a>
+    <aside class="enquiry">
+      <h3>Request a call back</h3>
+      <p>Tell us briefly about your matter and we will get in touch.</p>
+      <form class="form quick" data-quick novalidate>
+        <input type="text" name="name" placeholder="Your name" aria-label="Your name" required>
+        <input type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" required>
+        <select name="area" aria-label="Practice area"><option>Select practice area</option><option>Litigation</option><option>Wills &amp; Probate</option><option>Trusts &amp; Charities</option><option>Real Estate</option><option>Corporate</option><option>Family Law</option></select>
+        <button type="submit" class="btn btn-red">Request Call Back</button>
+        <p class="form-status" role="status"></p>
+      </form>
     </aside>
   </div>
-  <div class="container stats">
+</section>
+<section class="stats-wrap"><div class="container stats-card">
     <div><strong data-count="25">0</strong><span>Years of Experience</span></div>
     <div><strong data-count="1500">0</strong><span>Matters Handled</span></div>
     <div><strong data-count="12">0</strong><span>Legal Professionals</span></div>
     <div><strong data-count="4">0</strong><span>Courts &amp; Tribunals</span></div>
-  </div>
-</section><section class="section "><div class="container two-col">
+</div></section><div class="marquee"><div class="marquee-track"><span>Free Consultation</span><span>Experienced Advocates</span><span>24/7 Client Support</span><span>Confidential &amp; Ethical</span><span>Transparent Fees</span><span>Practical Solutions</span><span>Free Consultation</span><span>Experienced Advocates</span><span>24/7 Client Support</span><span>Confidential &amp; Ethical</span><span>Transparent Fees</span><span>Practical Solutions</span></div></div><section class="section has-badge"><div class="container two-col">
   <div><p class="eyebrow">About Us</p><h2>A firm built on trust, diligence and service</h2></div>
   <div class="prose"><p>Founded on the belief that <em>every step counts</em>, Sri Swastik Charities provides practical, well-reasoned legal advice across litigation, advisory and transactional work. We take the time to understand each client's situation before recommending a course of action.</p><a href="about.html" class="btn btn-blue">Explore</a></div>
-</div></section><section class="section dark"><div class="container">
+</div><div class="container"><div class="badge"><strong>25+</strong><span>Years of<br>experience</span></div></div></section><section class="section tint"><div class="container">
   <p class="eyebrow">Practice Areas</p><h2>How we can help</h2>
-  <div class="cards"><article class="card"><div class="ico">⚖</div><h3>Litigation &amp; Dispute Resolution</h3><p>We represent clients before civil courts, High Courts, tribunals and arbitration forums.</p></article><article class="card"><div class="ico">📜</div><h3>Wills, Probate &amp; Succession</h3><p>Planning for the transfer of assets, and resolving disputes after a loss, calls for care and discretion.</p></article><article class="card"><div class="ico">🤝</div><h3>Trusts &amp; Charitable Institutions</h3><p>We support trusts, societies and Section 8 companies from formation through day-to-day governance, including registrations, tax exemptions, annual compliance and amendments to founding documents.</p></article><article class="card"><div class="ico">🏠</div><h3>Real Estate &amp; Property</h3><p>From a first title search to the registration of the final deed, we help clients buy, sell, lease and develop property safely, and represent them in boundary, possession and partition disputes.</p></article><article class="card"><div class="ico">🏢</div><h3>Corporate &amp; Commercial</h3><p>We advise businesses from start-up to scale on structuring, contracts, governance and regulatory compliance, with practical, commercially minded advice.</p></article><article class="card"><div class="ico">👪</div><h3>Family &amp; Matrimonial Law</h3><p>Family disputes are deeply personal.</p></article></div>
-  <p class="center"><a href="practice-areas.html" class="btn btn-ghost">Explore all practice areas</a></p>
-</div></section><section class="section tint"><div class="container two-col">
+  <div class="tiles"><a class="tile-card" href="practice-areas.html"><span class="n">01</span><h3>Litigation &amp; Dispute Resolution</h3><p>We represent clients before civil courts, High Courts, tribunals and arbitration forums.</p><span class="go">Learn more →</span></a><a class="tile-card" href="practice-areas.html"><span class="n">02</span><h3>Wills, Probate &amp; Succession</h3><p>Planning for the transfer of assets, and resolving disputes after a loss, calls for care and discretion.</p><span class="go">Learn more →</span></a><a class="tile-card" href="practice-areas.html"><span class="n">03</span><h3>Trusts &amp; Charitable Institutions</h3><p>We support trusts, societies and Section 8 companies from formation through day-to-day governance, including registrations, tax exemptions, annual compliance and amendments to founding documents.</p><span class="go">Learn more →</span></a><a class="tile-card" href="practice-areas.html"><span class="n">04</span><h3>Real Estate &amp; Property</h3><p>From a first title search to the registration of the final deed, we help clients buy, sell, lease and develop property safely, and represent them in boundary, possession and partition disputes.</p><span class="go">Learn more →</span></a><a class="tile-card" href="practice-areas.html"><span class="n">05</span><h3>Corporate &amp; Commercial</h3><p>We advise businesses from start-up to scale on structuring, contracts, governance and regulatory compliance, with practical, commercially minded advice.</p><span class="go">Learn more →</span></a><a class="tile-card" href="practice-areas.html"><span class="n">06</span><h3>Family &amp; Matrimonial Law</h3><p>Family disputes are deeply personal.</p><span class="go">Learn more →</span></a></div>
+  <p class="center"><a href="practice-areas.html" class="btn btn-blue">Explore all practice areas</a></p>
+</div></section><section class="section"><div class="container"><p class="eyebrow">Our Process</p><h2>How we work with you</h2><div class="steps"><div class="step"><span class="num">01</span><h3>Consultation</h3><p>We listen, review your documents and understand your goals.</p></div><div class="step"><span class="num">02</span><h3>Strategy</h3><p>We outline the options, risks and a clear plan of action.</p></div><div class="step"><span class="num">03</span><h3>Action</h3><p>We draft, negotiate or litigate with careful preparation.</p></div><div class="step"><span class="num">04</span><h3>Resolution</h3><p>We see the matter through and keep you informed at every step.</p></div></div></div></section><section class="section "><div class="container two-col">
   <div><p class="eyebrow">Our Team</p><h2>Experienced lawyers, personal attention</h2></div>
   <div class="prose"><p>Our team brings together partners, counsel and associates across litigation, advisory and transactional work, each committed to clear communication and careful preparation.</p><a href="team.html" class="btn btn-blue">Explore</a></div>
-</div></section><section class="section"><div class="container">
+</div></section><section class="section dark"><div class="container"><p class="eyebrow">Client Reviews</p><h2>What clients say</h2><div class="cards three"><article class="card quote"><div class="stars">★★★★★</div><p>“Clear, honest advice from the first meeting. We always knew where our matter stood.”</p><p class="who">Client, property matter</p></article><article class="card quote"><div class="stars">★★★★★</div><p>“Handled our trust registration smoothly and explained every requirement in plain language.”</p><p class="who">Trustee, charitable trust</p></article><article class="card quote"><div class="stars">★★★★★</div><p>“Sensitive family matter handled with great discretion and care.”</p><p class="who">Client, family matter</p></article></div><p class="note light">Sample reviews — to be replaced with real client feedback.</p></div></section><section class="section"><div class="container two-col"><div><p class="eyebrow">FAQ</p><h2>Frequently asked questions</h2><p class="lead-dark">Quick answers to common questions. For anything else, get in touch.</p></div><div class="faq"><details><summary>Do you offer a free first consultation?</summary><p>Sample answer: yes, an initial discussion helps us understand your matter and explain how we can help.</p></details><details><summary>How are your fees structured?</summary><p>Sample answer: fees depend on the nature and complexity of the matter and are discussed transparently at the outset.</p></details><details><summary>Which courts do you appear in?</summary><p>Sample answer: we appear before civil courts, the High Court and various tribunals and forums.</p></details><details><summary>Is my information kept confidential?</summary><p>Sample answer: yes. All client communication is protected by strict professional confidentiality.</p></details><details><summary>How soon will you respond to my enquiry?</summary><p>Sample answer: we aim to respond within one working day.</p></details></div></div></section><section class="section"><div class="container">
   <p class="eyebrow">Publication</p><h2>Latest insights</h2>
   <div class="cards three"><article class="post"><span class="tag">Succession Law</span><h3>Seeking probate of a will: what you need to know</h3><p class="meta">27 Jan 2026</p><a href="article-1.html" class="link-arrow">Read article →</a></article><article class="post"><span class="tag">Trusts</span><h3>Compliance checklist for charitable trusts</h3><p class="meta">12 Dec 2025</p><a href="article-2.html" class="link-arrow">Read article →</a></article><article class="post"><span class="tag">Property</span><h3>Five checks before buying a residential plot</h3><p class="meta">03 Nov 2025</p><a href="article-3.html" class="link-arrow">Read article →</a></article></div>
   <p class="center"><a href="publications.html" class="btn btn-blue">Explore publications</a></p>
@@ -87,6 +93,6 @@
   </div>
 </footer>
 <a class="whatsapp" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16 3a13 13 0 0 0-11 19.9L3 29l6.3-2A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.6-5.5-1.6l-.4-.2-3.7 1.2 1.2-3.6-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.100 2.7 6.4 6.4 0 0 0 1.300 3.400 14.600 14.600 0 0 0 5.600 4.900c2 .8 2.800.9 3.800.7a3.200 3.200 0 0 0 2.100-1.500 2.600 2.600 0 0 0 .2-1.500c-.1-.1-.3-.2-.7-.4z"/></svg></a>
-<script src="js/main.js?v=4"></script>
+<script src="js/main.js?v=6"></script>
 </body>
 </html>

@@ -77,3 +77,13 @@ if (form) form.addEventListener('submit', e => {
   slider.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { show(i + +b.dataset.dir); start(); }));
   start();
 })();
+
+// Quick call-back form (front-end only)
+document.querySelectorAll('form[data-quick]').forEach(f => f.addEventListener('submit', e => {
+  e.preventDefault();
+  const st = f.querySelector('.form-status'), d = new FormData(f);
+  const ok = d.get('name').trim() && d.get('phone').trim();
+  st.className = 'form-status ' + (ok ? 'ok' : 'err');
+  st.textContent = ok ? 'Thank you! We will call you back shortly.' : 'Please enter your name and phone number.';
+  if (ok) f.reset();
+}));
