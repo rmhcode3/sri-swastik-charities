@@ -8,10 +8,26 @@
 <link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Frank+Ruhl+Libre:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=8">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="gSteel" x1="0" x2="1"><stop offset="0" stop-color="#2c425c"/><stop offset=".22" stop-color="#eaf3ff"/><stop offset=".5" stop-color="#a3bbd8"/><stop offset=".8" stop-color="#536f93"/><stop offset="1" stop-color="#26394f"/></linearGradient>
+<linearGradient id="gSteelV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6fbff"/><stop offset=".45" stop-color="#9fb8d6"/><stop offset="1" stop-color="#3b5676"/></linearGradient>
+<linearGradient id="gSteelBowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe9f9"/><stop offset=".4" stop-color="#7f9dc0"/><stop offset="1" stop-color="#2a4260"/></linearGradient>
+<radialGradient id="gSteelTop" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#b4c9e2"/><stop offset="1" stop-color="#5e7b9f"/></radialGradient>
+<radialGradient id="rRuby" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff9aa2"/><stop offset=".35" stop-color="#e31e2d"/><stop offset="1" stop-color="#6e0a14"/></radialGradient>
+<radialGradient id="rSphere" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#a7bfdc"/><stop offset="1" stop-color="#2e4562"/></radialGradient>
+<linearGradient id="gStoneH" x1="0" x2="1"><stop offset="0" stop-color="#7d8aa0"/><stop offset=".28" stop-color="#f4f8fd"/><stop offset=".6" stop-color="#cdd8e7"/><stop offset="1" stop-color="#6f7c92"/></linearGradient>
+<linearGradient id="gStoneV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f6fc"/><stop offset="1" stop-color="#aab7ca"/></linearGradient>
+<linearGradient id="gStoneD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b98ad"/><stop offset="1" stop-color="#5d6a80"/></linearGradient>
+<linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c58450"/><stop offset=".5" stop-color="#7a4622"/><stop offset="1" stop-color="#3f2110"/></linearGradient>
+<linearGradient id="gWoodH" x1="0" x2="1"><stop offset="0" stop-color="#3d210f"/><stop offset=".3" stop-color="#b87a44"/><stop offset=".62" stop-color="#7a4622"/><stop offset="1" stop-color="#34190b"/></linearGradient>
+<linearGradient id="gBookR" x1="0" x2="1"><stop offset="0" stop-color="#5c1d1d"/><stop offset=".5" stop-color="#b3302f"/><stop offset="1" stop-color="#4a1616"/></linearGradient>
+<linearGradient id="gBookB" x1="0" x2="1"><stop offset="0" stop-color="#0f2a49"/><stop offset=".5" stop-color="#2a68a3"/><stop offset="1" stop-color="#0c2038"/></linearGradient>
+<linearGradient id="gBookG" x1="0" x2="1"><stop offset="0" stop-color="#0a1a2e"/><stop offset=".5" stop-color="#243f62"/><stop offset="1" stop-color="#081524"/></linearGradient>
+</defs></svg>
 <div class="gate" id="gate" hidden>
   <div class="gate-box">
     <img src="images/logo.png" alt="Sri Swastik Charities">
@@ -22,44 +38,47 @@
       <li>There has been no advertisement, personal communication, solicitation, invitation or inducement of any sort from Sri Swastik Charities or its members to solicit any work through this website.</li>
       <li>The information on this website is for general purposes only and does not constitute legal advice.</li>
     </ul>
-    <button class="btn btn-red" id="gate-agree">I Agree &mdash; Proceed to Website</button>
+    <button class="btn bronze" id="gate-agree">I Agree &mdash; Proceed to Website</button>
   </div>
 </div>
-<div class="topbar"><div class="container"><span>Mon &ndash; Sat: 10:00 AM &ndash; 6:30 PM</span><span><a href="tel:+910000000000">+91 00000 00000</a><a href="mailto:info@example.com">info@example.com</a></span></div></div>
-<header class="site-header">
+<div class="topbar"><div class="container">
+  <span class="tb-links"><a href="index.html#testimonials">Client Reviews</a><i>-</i><a href="career.html">Careers</a><i>-</i><a href="index.html#faq">FAQs</a></span>
+  <span class="tb-right"><a href="tel:+910000000000">+91 00000 00000</a><a href="mailto:info@example.com">info@example.com</a><span class="soc"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4A22 22 0 0 0 14.4 3c-2.4 0-4.1 1.5-4.1 4.2v2.6H7.5V13h2.8v8z"/></svg></a><a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.7 3h3L14.1 10.6 22 21h-6.1l-4.8-6.3L5.6 21h-3l7.100-8.100L2 3h6.200l4.300 5.700zM16.700 19.200h1.700L7.400 4.700H5.600z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6V21h-4z"/></svg></a></span></span>
+</div></div>
+<header class="site-header" id="hdr">
   <div class="container nav-wrap">
     <a href="index.html" class="brand" aria-label="Sri Swastik Charities home"><img src="images/logo.png" alt="Sri Swastik Charities – Every step counts"></a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav" id="nav"><a href="about.html">About Us</a><a href="practice-areas.html">Practice Areas</a><a href="team.html">Our Team</a><a href="publications.html">Publication</a><a href="career.html">Career</a><a href="contact.html" class="nav-cta">Book a Consultation</a></nav>
+    <nav class="nav" id="nav"><a href="about.html">About Us</a><a href="practice-areas.html">Practice Areas</a><a href="team.html">Our Team</a><a href="publications.html">Publication</a><a href="career.html">Career</a><a href="contact.html">Contact Us</a><a href="contact.html" class="nav-cta">Free Consultation <span>↗</span></a></nav>
   </div>
 </header>
 <main>
-<section class="page-hero"><div class="container">
-  <p class="crumbs"><a href="index.html">Home</a> / <a href="publications.html">Publication</a> / Article</p>
-  <h1>Publication</h1><p>Article</p></div></section>
+<section class="page-hero" data-photo="images/hero.jpg"><div class="hero-bg"><svg viewBox="0 0 400 400" aria-hidden="true"><ellipse cx="200" cy="380" rx="160" ry="14" fill="#000" opacity=".4"/><path d="M96 352v14c0 9 47 17 104 17s104-8 104-17v-14z" fill="url(#gSteel)"/><ellipse cx="200" cy="352" rx="104" ry="17" fill="url(#gSteelTop)"/><path d="M136 330v18c0 7 29 13 64 13s64-6 64-13v-18z" fill="url(#gSteel)"/><ellipse cx="200" cy="330" rx="64" ry="12" fill="url(#gSteelTop)"/><path d="M190 92H210L214 326A14 5 0 0 1 186 326Z" fill="url(#gSteel)"/><path d="M176 316h48v12a24 6 0 0 1-48 0z" fill="url(#gSteel)"/><ellipse cx="200" cy="316" rx="24" ry="6" fill="url(#gSteelTop)"/><g><path d="M52 112L4 250M52 112L108 250M52 112L56 264" stroke="#9fb6d3" stroke-width="2" fill="none"/><ellipse cx="56" cy="250" rx="52" ry="12" fill="#13243b"/><path d="M4 250A52 12 0 0 0 108 250Q108 306 56 316Q4 306 4 250Z" fill="url(#gSteelBowl)"/><path d="M4 250A52 12 0 0 0 108 250" fill="none" stroke="#f2f8ff" stroke-width="3"/><ellipse cx="56" cy="250" rx="52" ry="12" fill="none" stroke="#c6d8ee" stroke-width="2.5" opacity=".9"/><ellipse cx="36" cy="282" rx="12" ry="22" fill="#fff" opacity=".2" transform="rotate(20 36 282)"/></g><g><path d="M340 112L292 250M340 112L396 250M340 112L344 264" stroke="#9fb6d3" stroke-width="2" fill="none"/><ellipse cx="344" cy="250" rx="52" ry="12" fill="#13243b"/><path d="M292 250A52 12 0 0 0 396 250Q396 306 344 316Q292 306 292 250Z" fill="url(#gSteelBowl)"/><path d="M292 250A52 12 0 0 0 396 250" fill="none" stroke="#f2f8ff" stroke-width="3"/><ellipse cx="344" cy="250" rx="52" ry="12" fill="none" stroke="#c6d8ee" stroke-width="2.5" opacity=".9"/><ellipse cx="324" cy="282" rx="12" ry="22" fill="#fff" opacity=".2" transform="rotate(20 324 282)"/></g><rect x="194" y="80" width="12" height="16" fill="url(#gSteel)"/><path d="M52 96h296a6 6 0 0 1 0 12H52a6 6 0 0 1 0-12z" fill="url(#gSteelV)"/><rect x="58" y="98" width="284" height="2" rx="1" fill="#fff" opacity=".7"/><circle cx="52" cy="102" r="11" fill="url(#rSphere)"/><circle cx="348" cy="102" r="11" fill="url(#rSphere)"/><circle cx="200" cy="62" r="21" fill="url(#rRuby)"/><ellipse cx="193" cy="53" rx="7" ry="4.5" fill="#fff" opacity=".7"/></svg></div><div class="container">
+  <p class="crumbs"><a href="index.html">Home</a> / <a href="publications.html">Publication</a> / Article</p><h1>Publication</h1><p>Article</p></div></section>
 <section class="section"><div class="container narrow article">
   <a href="publications.html" class="back">← Back to Publications</a>
-  <span class="tag">Succession Law</span><h2>Will or gift deed? Choosing how to pass on property</h2><p class="meta">Published on: 22 Aug 2025</p>
+  <span class="tagp">Succession Law</span><h2 class="display">Will or gift deed? Choosing how to pass on property</h2><p class="adate">Published on: 22 Aug 2025</p>
   <p>This is a sample article. The full text of the firm's article will appear here, with headings, paragraphs and any references the author wishes to include.</p>
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
   <h3>Key takeaways</h3>
   <ul class="ticks"><li>Sample point one</li><li>Sample point two</li><li>Sample point three</li></ul>
   <p class="note">This article is for general information only and is not legal advice.</p>
   <div class="art-nav"><a href="article-6.html">← Previous</a><a href="article-8.html">Next →</a></div>
-</div></section><section class="cta-band"><div class="container"><div><h2>Need legal advice? Let's talk.</h2><p>Book a confidential consultation with our team.</p></div><a href="contact.html" class="btn btn-red">Contact Us</a></div></section>
+</div></section><section class="cta-band"><div class="container"><div><h2>Need legal advice? Let's talk.</h2><p>Book a confidential consultation with our team.</p></div><a href="contact.html" class="btn white">Free Consultation <span>↗</span></a></div></section>
 </main>
 <footer class="site-footer">
   <div class="container foot-grid">
-    <div class="foot-brand"><img src="images/logo.png" alt="Sri Swastik Charities"><p>Trusted legal counsel, every step of the way.</p></div>
-    <div><h4>Quick Links</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="practice-areas.html">Practice Areas</a><a href="team.html">Our Team</a><a href="publications.html">Publication</a><a href="career.html">Career</a><a href="contact.html">Contact Us</a></div>
-    <div><h4>Contact</h4><p>123, Sample Street, City &ndash; 500001</p><p><a href="tel:+910000000000">+91 00000 00000</a></p><p><a href="mailto:info@example.com">info@example.com</a></p></div>
+    <div class="foot-sub"><h4>Subscribe to our newsletter and receive the latest legal updates in your inbox.</h4><a href="contact.html" class="btn white">Subscribe <span>↗</span></a></div>
+    <div><h5>About</h5><a href="about.html">Our Firm</a><a href="team.html">Our Team</a><a href="publications.html">Publication</a><a href="career.html">Careers</a><a href="contact.html">Contact Us</a></div>
+    <div><h5>Practice Areas</h5><a href="practice-areas.html">Litigation &amp; Dispute Resolution</a><a href="practice-areas.html">Wills, Probate &amp; Succession</a><a href="practice-areas.html">Trusts &amp; Charitable Institutions</a><a href="practice-areas.html">Real Estate &amp; Property</a><a href="practice-areas.html">Corporate &amp; Commercial</a><a href="practice-areas.html">Family &amp; Matrimonial Law</a></div>
+    <div><h5>Quick Contact</h5><p>123, Sample Street, City &ndash; 500001, India</p><p><a href="mailto:info@example.com" class="gold">info@example.com</a></p><p><a href="tel:+910000000000">+91 00000 00000</a></p></div>
   </div>
   <div class="container foot-bottom">
-    <p class="legal-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></p>
     <p>&copy; <span id="year"></span> Sri Swastik Charities. All rights reserved.</p>
+    <p class="legal-links"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a></p>
   </div>
 </footer>
-<a class="whatsapp" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16 3a13 13 0 0 0-11 19.9L3 29l6.3-2A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.6-5.5-1.6l-.4-.2-3.7 1.2 1.2-3.6-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.100 2.7 6.4 6.4 0 0 0 1.300 3.400 14.600 14.600 0 0 0 5.600 4.900c2 .8 2.800.9 3.800.7a3.200 3.200 0 0 0 2.100-1.500 2.600 2.600 0 0 0 .2-1.500c-.1-.1-.3-.2-.7-.4z"/></svg></a>
-<script src="js/main.js?v=6"></script>
+<a class="whatsapp" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11 19.9L3 29l6.3-2A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.6-5.5-1.6l-.4-.2-3.7 1.2 1.2-3.6-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 4.9c2 .8 2.8.9 3.8.7a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.7-.4z"/></svg></a>
+<script src="js/main.js?v=8"></script>
 </body>
 </html>

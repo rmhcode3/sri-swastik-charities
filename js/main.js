@@ -13,8 +13,14 @@ nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
 // Footer year
 document.getElementById('year').textContent = new Date().getFullYear();
 
+// Sticky header after scrolling
+const hdr = document.getElementById('hdr');
+const onScroll = () => hdr.classList.toggle('stuck', window.scrollY > 90);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
 // Scroll reveal
-const revealEls = document.querySelectorAll('.card, .member, .post, .prose, .job, .form, .hero-card');
+const revealEls = document.querySelectorAll('.pcard, .fcard, .acard, .mem, .qcard, .award, .issue, .job, .about-r, .msg-r, .cs-form');
 revealEls.forEach(el => el.classList.add('reveal'));
 const io = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
@@ -40,15 +46,17 @@ counters.forEach(c => co.observe(c));
 
 // Contact form (front-end only; connect to a backend/email service later)
 const form = document.getElementById('contact-form');
-const status = form && form.querySelector('.form-status');
-if (form) form.addEventListener('submit', e => {
-  e.preventDefault();
-  const d = new FormData(form);
-  const ok = d.get('name').trim() && /\S+@\S+\.\S+/.test(d.get('email')) && d.get('message').trim();
-  status.className = 'form-status ' + (ok ? 'ok' : 'err');
-  status.textContent = ok ? 'Thank you! We will get back to you shortly.' : 'Please fill in your name, a valid email and a message.';
-  if (ok) form.reset();
-});
+if (form) {
+  const status = form.querySelector('.form-status');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const ok = d.get('name').trim() && /\S+@\S+\.\S+/.test(d.get('email')) && d.get('message').trim();
+    status.className = 'form-status ' + (ok ? 'ok' : 'err');
+    status.textContent = ok ? 'Thank you! We will get back to you shortly.' : 'Please fill in your name, a valid email and a message.';
+    if (ok) form.reset();
+  });
+}
 
 // BCI disclaimer gate (shown once per browser)
 (function () {
@@ -66,24 +74,20 @@ if (form) form.addEventListener('submit', e => {
   });
 })();
 
-// Awards slider
-(function () {
-  const slider = document.getElementById('slider');
-  if (!slider) return;
-  const slides = [...slider.querySelectorAll('.slide')];
-  let i = 0, timer;
-  const show = n => { slides[i].classList.remove('on'); i = (n + slides.length) % slides.length; slides[i].classList.add('on'); };
-  const start = () => { clearInterval(timer); timer = setInterval(() => show(i + 1), 4500); };
-  slider.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { show(i + +b.dataset.dir); start(); }));
-  start();
-})();
+// Real photos: use images/<name>.jpg when present, otherwise keep the artwork
+document.querySelectorAll('[data-photo]').forEach(el => {
+  const src = el.dataset.photo, im = new Image();
+  im.onload = () => { el.style.setProperty('--photo', 'url("' + im.src + '")'); el.classList.add('has-photo'); };
+  im.src = src;
+});
 
-// Quick call-back form (front-end only)
-document.querySelectorAll('form[data-quick]').forEach(f => f.addEventListener('submit', e => {
-  e.preventDefault();
-  const st = f.querySelector('.form-status'), d = new FormData(f);
-  const ok = d.get('name').trim() && d.get('phone').trim();
-  st.className = 'form-status ' + (ok ? 'ok' : 'err');
-  st.textContent = ok ? 'Thank you! We will call you back shortly.' : 'Please enter your name and phone number.';
-  if (ok) f.reset();
-}));
+// 3D tilt of illustrations following the mouse
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const root = document.documentElement;
+  window.addEventListener('mousemove', e => {
+    const x = e.clientX / window.innerWidth - 0.5, y = e.clientY / window.innerHeight - 0.5;
+    root.style.setProperty('--ry', (-16 + x * 30).toFixed(1) + 'deg');
+    root.style.setProperty('--rx', (5 - y * 16).toFixed(1) + 'deg');
+  }, { passive: true });
+})();
