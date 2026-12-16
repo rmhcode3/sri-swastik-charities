@@ -44,17 +44,39 @@ const co = new IntersectionObserver(entries => {
 }, { threshold: 0.5 });
 counters.forEach(c => co.observe(c));
 
-// Contact form (front-end only; connect to a backend/email service later)
+// Contact form -> Web3Forms (https://web3forms.com). The access key is set on the <form data-access-key="...">.
 const form = document.getElementById('contact-form');
 if (form) {
   const status = form.querySelector('.form-status');
-  form.addEventListener('submit', e => {
+  const btn = form.querySelector('button[type="submit"]');
+  const say = (ok, msg) => { status.className = 'form-status ' + (ok ? 'ok' : 'err'); status.textContent = msg; };
+  form.addEventListener('submit', async e => {
     e.preventDefault();
     const d = new FormData(form);
-    const ok = d.get('name').trim() && /\S+@\S+\.\S+/.test(d.get('email')) && d.get('message').trim();
-    status.className = 'form-status ' + (ok ? 'ok' : 'err');
-    status.textContent = ok ? 'Thank you! We will get back to you shortly.' : 'Please fill in your name, a valid email and a message.';
-    if (ok) form.reset();
+    const valid = d.get('name').trim() && /\S+@\S+\.\S+/.test(d.get('email')) && d.get('message').trim();
+    if (!valid) return say(false, 'Please fill in your name, a valid email and a message.');
+    if (d.get('botcheck')) return;                       // spam honeypot
+    const key = form.dataset.accessKey;
+    if (!key || key.startsWith('YOUR_')) return say(false, 'The form is not connected yet. Please call or email us instead.');
+    const area = d.get('area') && d.get('area') !== 'Type of the case' ? d.get('area') : 'Not specified';
+    const payload = {
+      access_key: key,
+      subject: 'New enquiry from Sri Swastik Charities website',
+      from_name: 'Sri Swastik Charities website',
+      name: d.get('name').trim(), email: d.get('email').trim(),
+      phone: (d.get('phone') || '').trim(), case_type: area, message: d.get('message').trim()
+    };
+    btn.disabled = true; say(true, 'Sending...');
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload)
+      });
+      const res = await r.json();
+      if (res.success) { say(true, 'Thank you! We will get back to you shortly.'); form.reset(); }
+      else say(false, 'Sorry, we could not send your message. Please try again or call us.');
+    } catch (err) {
+      say(false, 'Network error. Please try again or call us.');
+    } finally { btn.disabled = false; }
   });
 }
 
